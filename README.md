@@ -46,7 +46,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><img src="./assets/stats.svg" width="100%" alt="GitHub stats"/></picture>
 </p>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=XeonSeunghee&background=0D1117&border=30363D&ring=5B8CF5&fire=6F9BFF&currStreakLabel=6F9BFF&sideLabels=E6EDF3&dates=8B949E&stroke=30363D&currStreakNum=E6EDF3&sideNums=E6EDF3&border_radius=14"><img src="https://streak-stats.demolab.com?user=XeonSeunghee&background=FFFFFF&border=1D2A5C&ring=5B8CF5&fire=6F9BFF&currStreakLabel=3A63D6&sideLabels=222222&dates=666666&stroke=222222&currStreakNum=222222&sideNums=222222&border_radius=14" alt="Streak"/></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg"><img src="./assets/streak.svg" width="100%" alt="Contribution streak"/></picture></p>
 
 </details>
 

@@ -1,4 +1,4 @@
-name: Update stats card
+name: Update stats cards
 
 on:
   schedule:
@@ -20,5 +20,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg assets/stats-dark.svg
+          git add assets/stats.svg assets/stats-dark.svg assets/streak.svg assets/streak-dark.svg
           git diff --cached --quiet || (git commit -m "Update stats card" && git push)
