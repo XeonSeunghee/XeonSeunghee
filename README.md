@@ -1,5 +1,9 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header.svg" width="100%" align="top" alt="HIpoHipO"/></picture><a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-about-dark.svg"><img src="./assets/btn-about.svg" width="20%" align="top" alt="About"/></picture></a><a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-stack-dark.svg"><img src="./assets/btn-stack.svg" width="20%" align="top" alt="Stack"/></picture></a><a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-projects-dark.svg"><img src="./assets/btn-projects.svg" width="20%" align="top" alt="Projects"/></picture></a><a href="#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-stats-dark.svg"><img src="./assets/btn-stats.svg" width="20%" align="top" alt="Stats"/></picture></a><a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-contact-dark.svg"><img src="./assets/btn-contact.svg" width="20%" align="top" alt="Contact"/></picture></a></p>
 
+<table>
+<tr>
+<td>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chat-top-dark.svg"><img src="./assets/chat-top.svg" width="100%" alt="HIpoHipO"/></picture>
 
 <p align="center"><sub>Today</sub></p>
@@ -61,5 +65,9 @@
 </details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bubbles/typing-dark.svg"><img src="./assets/bubbles/typing.svg" alt="typing"/></picture>
+
+</td>
+</tr>
+</table>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer.svg" width="100%" alt=""/></picture>
