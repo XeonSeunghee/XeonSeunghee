@@ -1,0 +1,34 @@
+{
+  "about": {
+    "q": "Who are you?",
+    "a": [
+      "Write a line or two about yourself here.",
+      "Now: what I'm building",
+      "Learning: what I'm studying"
+    ]
+  },
+  "stack": {
+    "q": "What do you work with?",
+    "a": [
+      "These are the tools I use most."
+    ]
+  },
+  "projects": {
+    "q": "What are you building?",
+    "a": [
+      "Here's what I've been working on."
+    ]
+  },
+  "stats": {
+    "q": "How's your GitHub activity?",
+    "a": [
+      "Here are my stats."
+    ]
+  },
+  "contact": {
+    "q": "How can I reach you?",
+    "a": [
+      "GitHub is the best place."
+    ]
+  }
+}
