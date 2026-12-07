@@ -56,9 +56,9 @@
 <p align="right"><img src="./assets/bubbles/contact-a1.svg" alt="GitHub is the best place."/><br></p>
 
 <p align="right">
-  <a href="https://github.com/XeonSeunghee"><img src="https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://github.com/XeonSeunghee"><img src="./assets/contact-github.svg" height="48" alt="GitHub"/></a>
   <!-- Uncomment and add your address if needed -->
-  <!-- <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-5B8CF5?style=for-the-badge&logo=gmail&logoColor=white"/></a> -->
+  <!-- <a href="mailto:you@example.com"><img src="./assets/contact-email.svg" height="48" alt="Email"/></a> -->
 </p>
 
 </details>
