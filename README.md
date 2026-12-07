@@ -31,9 +31,9 @@
 
 | Date | Project | Description |
 |:--|:--|:--|
-| `2026.12` | **[Project name](https://github.com/XeonSeunghee)** | One-line description |
-| `2026.10` | **[Project name](https://github.com/XeonSeunghee)** | One-line description |
-| `2026.08` | **[Project name](https://github.com/XeonSeunghee)** | One-line description |
+| `2026.06` | **[isaac-portfolio](https://github.com/XeonSeunghee/isaac-portfolio)** | Portfolio web app: Three.js isometric scene and a résumé-based RAG chatbot · [live](https://isaac-portfolio-phi.vercel.app) |
+| `2026.06` | **[backend](https://github.com/XeonSeunghee/backend)** | FastAPI API with auth, SQLAlchemy/PostgreSQL and PDF parsing |
+| `2025.08` | **[react-toy-todoapp](https://github.com/XeonSeunghee/react-toy-todoapp)** | Todo app in React + Vite for learning state and data flow |
 
 </details>
 
@@ -43,8 +43,7 @@
 <p align="right"><img src="./assets/bubbles/stats-a1.svg" alt="Here are my stats."/><br></p>
 
 <p align="right">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=XeonSeunghee&show_icons=true&bg_color=0d1117&title_color=6f9bff&text_color=e6edf3&icon_color=5b8cf5&border_color=30363d&border_radius=14"><img src="https://github-readme-stats.vercel.app/api?username=XeonSeunghee&show_icons=true&bg_color=ffffff&title_color=3a63d6&text_color=222222&icon_color=5b8cf5&border_color=1d2a5c&border_radius=14" height="165" alt="GitHub stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=XeonSeunghee&layout=compact&bg_color=0d1117&title_color=6f9bff&text_color=e6edf3&border_color=30363d&border_radius=14"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XeonSeunghee&layout=compact&bg_color=ffffff&title_color=3a63d6&text_color=222222&border_color=1d2a5c&border_radius=14" height="165" alt="Top languages"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><img src="./assets/stats.svg" width="100%" alt="GitHub stats"/></picture>
 </p>
 
 <p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=XeonSeunghee&background=0D1117&border=30363D&ring=5B8CF5&fire=6F9BFF&currStreakLabel=6F9BFF&sideLabels=E6EDF3&dates=8B949E&stroke=30363D&currStreakNum=E6EDF3&sideNums=E6EDF3&border_radius=14"><img src="https://streak-stats.demolab.com?user=XeonSeunghee&background=FFFFFF&border=1D2A5C&ring=5B8CF5&fire=6F9BFF&currStreakLabel=3A63D6&sideLabels=222222&dates=666666&stroke=222222&currStreakNum=222222&sideNums=222222&border_radius=14" alt="Streak"/></picture></p>
