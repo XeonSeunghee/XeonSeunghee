@@ -2,9 +2,9 @@
   "about": {
     "q": "Who are you?",
     "a": [
-      "Write a line or two about yourself here.",
-      "Now: what I'm building",
-      "Learning: what I'm studying"
+      "I build web apps, 3D on the web, and AI tools.",
+      "Now: LLM apps with RAG and FastAPI",
+      "Learning: Three.js and interactive 3D"
     ]
   },
   "stack": {

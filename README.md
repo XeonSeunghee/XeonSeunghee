@@ -11,7 +11,7 @@
 <a id="about"></a>
 <details open>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bubbles/about-q-dark.svg"><img src="./assets/bubbles/about-q.svg" align="top" alt="Who are you?"/></picture></summary>
-<p align="right"><img src="./assets/bubbles/about-a1.svg" alt="Write a line or two about yourself here."/><br><img src="./assets/bubbles/about-a2.svg" alt="Now: what I'm building"/><br><img src="./assets/bubbles/about-a3.svg" alt="Learning: what I'm studying"/><br></p>
+<p align="right"><img src="./assets/bubbles/about-a1.svg" alt="I build web apps, 3D on the web, and AI tools."/><br><img src="./assets/bubbles/about-a2.svg" alt="Now: LLM apps with RAG and FastAPI"/><br><img src="./assets/bubbles/about-a3.svg" alt="Learning: Three.js and interactive 3D"/><br></p>
 
 </details>
 
@@ -20,7 +20,7 @@
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bubbles/stack-q-dark.svg"><img src="./assets/bubbles/stack-q.svg" align="top" alt="What do you work with?"/></picture></summary>
 <p align="right"><img src="./assets/bubbles/stack-a1.svg" alt="These are the tools I use most."/><br></p>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,js,ts,react,mysql,git&theme=dark"><img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,mysql,git&theme=light" alt="Tech stack"/></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,threejs,python,fastapi,git&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,threejs,python,fastapi,git&theme=light" alt="Tech stack"/></picture></p>
 
 </details>
 
