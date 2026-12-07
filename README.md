@@ -20,7 +20,7 @@
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bubbles/stack-q-dark.svg"><img src="./assets/bubbles/stack-q.svg" align="top" alt="What do you work with?"/></picture></summary>
 <p align="right"><img src="./assets/bubbles/stack-a1.svg" alt="These are the tools I use most."/><br></p>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,threejs,python,fastapi,git&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,threejs,python,fastapi,git&theme=light" alt="Tech stack"/></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack.svg" width="100%" alt="TypeScript, JavaScript, React, Three.js, Python, FastAPI, Git"/></picture></p>
 
 </details>
 
