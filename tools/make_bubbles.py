@@ -9,7 +9,7 @@ from xml.sax.saxutils import escape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "assets", "bubbles")
 FONT = '-apple-system,"Helvetica Neue","Segoe UI",Arial,sans-serif'
-BLUE, GRAY = "#1d8af5", "#e9e9eb"
+BLUE, GRAY, GRAY_DARK = "#1d8af5", "#e9e9eb", "#3a3a3c"
 FS, LH, PX, PY_, MAXW = 15, 20, 14, 9, 430
 
 
@@ -32,11 +32,11 @@ def wrap(text):
     return lines + [cur] if cur else lines
 
 
-def bubble(text, side, tail_on=True):
+def bubble(text, side, tail_on=True, dark=False):
     lines = wrap(text)
     w = round(max(text_width(l) for l in lines) + 2 * PX)
     h = len(lines) * LH + 2 * PY_
-    fill, color = (BLUE, "#fff") if side == "right" else (GRAY, "#111")
+    fill, color = (BLUE, "#fff") if side == "right" else ((GRAY_DARK, "#fff") if dark else (GRAY, "#111"))
     if side == "right":
         x0 = 0
         tail = f"M{w-12},{h-16} C{w-10},{h-4} {w-4},{h} {w+7},{h} C{w},{h-3} {w},{h-9} {w},{h-18} Z"
@@ -53,15 +53,17 @@ def bubble(text, side, tail_on=True):
     )
 
 
-def typing():
+def typing(dark=False):
+    gray = GRAY_DARK if dark else GRAY
+    dot = "#9a9aa0" if dark else "#8e8e93"
     dots = "".join(
-        f'<circle cx="{22+i*12}" cy="19" r="4.5" fill="#8e8e93" style="animation-delay:{i*0.2}s"/>' for i in range(3)
+        f'<circle cx="{22+i*12}" cy="19" r="4.5" fill="{dot}" style="animation-delay:{i*0.2}s"/>' for i in range(3)
     )
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="73" height="38" viewBox="0 0 73 38">'
         "<style>circle{animation:d 1.2s infinite}@keyframes d{0%,60%,100%{opacity:.35}30%{opacity:1}}</style>"
-        f'<rect x="7" y="0" width="66" height="38" rx="19" fill="{GRAY}"/>'
-        f'<circle cx="7" cy="34" r="5" fill="{GRAY}"/><circle cx="2" cy="37" r="2" fill="{GRAY}"/>{dots}</svg>'
+        f'<rect x="7" y="0" width="66" height="38" rx="19" fill="{gray}"/>'
+        f'<circle cx="7" cy="34" r="5" fill="{gray}"/><circle cx="2" cy="37" r="2" fill="{gray}"/>{dots}</svg>'
     )
 
 
@@ -70,9 +72,11 @@ def main():
     data = json.load(open(os.path.join(ROOT, "tools", "bubbles.json"), encoding="utf-8"))
     for key, item in data.items():
         open(os.path.join(OUT, f"{key}-q.svg"), "w", encoding="utf-8").write(bubble(item["q"], "left"))
+        open(os.path.join(OUT, f"{key}-q-dark.svg"), "w", encoding="utf-8").write(bubble(item["q"], "left", dark=True))
         for i, a in enumerate(item["a"], 1):
             open(os.path.join(OUT, f"{key}-a{i}.svg"), "w", encoding="utf-8").write(bubble(a, "right", i == len(item["a"])))
     open(os.path.join(OUT, "typing.svg"), "w", encoding="utf-8").write(typing())
+    open(os.path.join(OUT, "typing-dark.svg"), "w", encoding="utf-8").write(typing(dark=True))
     print("wrote", sorted(os.listdir(OUT)))
 
 
